@@ -45,22 +45,6 @@ sections:
 
 
   - block: collection
-    id: publications
-    content:
-      #page_type: publication
-      title: Publications
-      text: 
-      filters:
-        #publication_type: '2'
-        folders:
-          - publication
-        exclude_featured: false
-    design:
-      columns: '2'
-      view: citation
-
-
-  - block: collection
     id: wps
     content:
       #page_type: wp
@@ -79,6 +63,22 @@ sections:
     design:
       columns: '2'
       view: citation
+
+  - block: collection
+    id: publications
+    content:
+      #page_type: publication
+      title: Publications
+      text: 
+      filters:
+        #publication_type: '2'
+        folders:
+          - publication
+        exclude_featured: false
+    design:
+      columns: '2'
+      view: citation
+
 
   - block: collection
     id: policypapers

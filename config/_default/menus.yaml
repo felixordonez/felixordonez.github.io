@@ -8,7 +8,7 @@ main:
     url: '#about'
     weight: 10
   - name: Research
-    url: '#publications'
+    url: '#wps'
     weight: 15    
   #- name: Projects
   #  url: '#wps'
