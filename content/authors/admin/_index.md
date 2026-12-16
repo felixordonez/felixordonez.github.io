@@ -104,7 +104,9 @@ social:
 highlight_name: true
 ---
 
-I am a PhD student in Finance at [BI Norwegian Business School](https://www.bi.edu/research/find-department/department-of-finance/), under the supervision of [Andreas Fagereng](https://sites.google.com/site/andreasfagereng/) and [Alfonso Irarrazabal](https://www.bi.no/en/about-bi/employees/department-of-economics/alfonso-irarrazabal/). In 2027, I will be a visiting PhD student at [London Business School](https://www.london.edu/). My research interests are in household finance, with a focus on the dynamics of entrepreneurship and its interaction with taxation. I was a researcher at the [Faculty of Economics at Universidad de Santiago de Chile](https://fae.usach.cl/fae/), and also contributed as a programmer to the [Dynare-Julia](https://github.com/DynareJulia/Dynare.jl) project.
+I am a PhD student in Finance at [BI Norwegian Business School](https://www.bi.edu/research/find-department/department-of-finance/), under the supervision of [Andreas Fagereng](https://sites.google.com/site/andreasfagereng/) and [Alfonso Irarrazabal](https://www.bi.no/en/about-bi/employees/department-of-economics/alfonso-irarrazabal/). Exciting news: in 2027, I will be visiting [London Business School](https://www.london.edu/)!
+
+My research interests are in household finance, with a focus on the dynamics of entrepreneurship and its interaction with taxation. I am also a researcher at [HOFIMAR](https://www.bi.no/en/research/research-centres/household-finance-and-macroeconomic-research/). Previously, I was a researcher at the [Faculty of Economics at Universidad de Santiago de Chile](https://fae.usach.cl/fae/), and also contributed as a programmer to the [Dynare-Julia](https://github.com/DynareJulia/Dynare.jl) project.
 
 🔽 Download my [CV](uploads/resume.pdf)
 {style="text-align: justify;"}
