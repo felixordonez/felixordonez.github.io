@@ -2,8 +2,8 @@
 title: "Inheritance Taxation in Dynastic Finance"
 authors:
 - Andreas Fagereng
-- Gisle Natvik
 - Elin Halvorsen
+- Gisle Natvik
 - admin
 
 # Date only sets the order within "Work in progress" (newest first); the year is hidden.

@@ -1,0 +1,30 @@
+{{/* Override of Hugo Blox blox-bootstrap v5.9.7 page_metadata_authors.html.
+     Only change: authors listed in data/coauthors.yaml link to their own web page
+     (new tab) instead of the site's internal author page. */}}
+
+{{- $taxonomy := "authors" }}
+{{- $coauthors := site.Data.coauthors | default dict }}
+{{ if .Param $taxonomy }}
+  {{ range $index, $value := (.GetTerms $taxonomy) }}
+    {{- /* Highlight the author's name? */ -}}
+    {{- $highlight_name := .Page.Params.highlight_name | default false -}}
+    {{- $ext_url := index $coauthors (trim .LinkTitle " ") -}}
+
+    {{- if gt $index 0 }}, {{ end -}}
+    <span {{ if $highlight_name }}class="author-highlighted"{{end}}>
+      {{/* Effectively check the page's `_build` option as `_build` is not exposed in Hugo's Page object. */}}
+      {{- if $ext_url -}}
+        <a href="{{ $ext_url }}" target="_blank" rel="noopener">{{ .LinkTitle }}</a>
+      {{- else if .RelPermalink -}}
+        <a href="{{.RelPermalink}}">{{.LinkTitle}}</a>
+      {{- else -}}
+        {{ .LinkTitle }}
+      {{- end -}}
+    </span>
+    {{- if isset $.Params "author_notes" -}}
+      {{- with (index $.Params.author_notes $index) -}}
+        <i class="author-notes fas fa-info-circle" data-toggle="tooltip" title="{{.}}"></i>
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
