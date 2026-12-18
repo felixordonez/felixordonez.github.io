@@ -7,7 +7,7 @@
 
 appearance:
   theme_day: ''        # empty = dark-only site (no day/night toggle)
-  theme_night: navy    # data/themes/navy.toml
+  theme_night: petrol  # data/themes/petrol.toml (alternative: navy)
   font: minimal
   font_size: L
 

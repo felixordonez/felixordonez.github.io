@@ -1,0 +1,23 @@
+# Theme metadata
+name = "Petrol"
+
+# Petrol green (verde petróleo) site background. Used as a dark-only theme:
+# in config/_default/params.yaml set `theme_day: ''` and `theme_night: petrol`.
+
+[dark]
+  # Primary
+  primary = "#9fe3d6"
+
+  link = "#9fe3d6"
+  link_hover = "#d0f3ec"
+
+  # Menu
+  menu_primary = "#072d31"
+  menu_text = "rgba(255, 255, 255, 0.75)"
+  menu_text_active = "#ffffff"
+  menu_title = "#ffffff"
+
+  # Backgrounds
+  background = "#0b3b40"
+  home_section_odd = "#0b3b40"
+  home_section_even = "#0e464c"
