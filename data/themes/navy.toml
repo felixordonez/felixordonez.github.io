@@ -1,0 +1,23 @@
+# Theme metadata
+name = "Navy"
+
+# Navy blue site background. Used as a dark-only theme:
+# in config/_default/params.yaml set `theme_day: ''` and `theme_night: navy`.
+
+[dark]
+  # Primary
+  primary = "#9fc9ff"
+
+  link = "#9fc9ff"
+  link_hover = "#d3e6ff"
+
+  # Menu
+  menu_primary = "#081a33"
+  menu_text = "rgba(255, 255, 255, 0.75)"
+  menu_text_active = "#ffffff"
+  menu_title = "#ffffff"
+
+  # Backgrounds
+  background = "#0b1f3a"
+  home_section_odd = "#0b1f3a"
+  home_section_even = "#0e2647"

@@ -6,8 +6,8 @@
 # Appearance
 
 appearance:
-  theme_day: minimal
-  theme_night: minimal
+  theme_day: ''        # empty = dark-only site (no day/night toggle)
+  theme_night: navy    # data/themes/navy.toml
   font: minimal
   font_size: L
 
